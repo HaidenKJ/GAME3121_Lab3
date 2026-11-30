@@ -7,7 +7,7 @@ public class PlayerController : MonoBehaviour
     public float thrustForce = 1f;
     public float maxSpeed = 5f;
 
-    public GameObject boosterFlame;
+    // public GameObject boosterFlame;
     public GameObject trailPrefab;
     private GameObject currentTrail; 
     public Transform trailPoint; 
@@ -40,14 +40,16 @@ public class PlayerController : MonoBehaviour
 
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
-            boosterFlame.SetActive(true);
-            anim.SetBool("Thrust", boosterFlame);
+            // boosterFlame.SetActive(true);
+            bool ThrustActive = true;
+            anim.SetBool("Thrust", ThrustActive);
             currentTrail = Instantiate(trailPrefab, trailPoint.transform.position, Quaternion.identity, transform);
         }
         else if (Mouse.current.leftButton.wasReleasedThisFrame)
         {
-            boosterFlame.SetActive(false);
-            anim.SetBool("Thrust", boosterFlame);
+            // boosterFlame.SetActive(false);
+            bool ThrustActive = false;
+            anim.SetBool("Thrust", ThrustActive);
             DetachTrail();
         }
     }
