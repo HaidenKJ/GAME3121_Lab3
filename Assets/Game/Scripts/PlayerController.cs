@@ -8,9 +8,10 @@ public class PlayerController : MonoBehaviour
     public float maxSpeed = 5f;
 
     public GameObject boosterFlame;
-    public GameObject trailPrefab; //
-    private GameObject currentTrail; // Reference to the current trail instance
-    public Transform trailPoint; // Point where the trail should be instantiated
+    public GameObject trailPrefab;
+    private GameObject currentTrail; 
+    public Transform trailPoint; 
+    private Animator anim;
 
     Rigidbody2D rb;
     private float lastWallSound = -1f;
@@ -18,6 +19,7 @@ public class PlayerController : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        anim = GetComponent<Animator>();
     }
 
     void Update()
@@ -39,11 +41,13 @@ public class PlayerController : MonoBehaviour
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             boosterFlame.SetActive(true);
+            anim.SetBool("Thrust", boosterFlame);
             currentTrail = Instantiate(trailPrefab, trailPoint.transform.position, Quaternion.identity, transform);
         }
         else if (Mouse.current.leftButton.wasReleasedThisFrame)
         {
             boosterFlame.SetActive(false);
+            anim.SetBool("Thrust", boosterFlame);
             DetachTrail();
         }
     }
