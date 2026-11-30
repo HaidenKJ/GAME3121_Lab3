@@ -1382,6 +1382,33 @@ MonoBehaviour:
     m_PanelRenderer: {fileID: 919065532}
     m_AuthoringPath:
       m_PathIds: 2b7c9526i
+--- !u!1 &2047384132 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9181633361351439756, guid: def199b20a06a44459c2437ed8314eb3, type: 3}
+  m_PrefabInstance: {fileID: 1027021938217360257}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &2047384135
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2047384132}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 1f537764cb4abea4c9354e976f8743fe, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!4 &471155587140298502 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3020119438938913775, guid: b9d17e3e6d6d3cf4a919b61856be65dd, type: 3}
@@ -1567,7 +1594,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9181633361351439756, guid: def199b20a06a44459c2437ed8314eb3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2047384135}
   m_SourcePrefab: {fileID: 100100000, guid: def199b20a06a44459c2437ed8314eb3, type: 3}
 --- !u!1001 &2709111415778785873
 PrefabInstance:
